@@ -1,3 +1,9 @@
+# References #
+  * Z80 instruction manual: http://clrhome.org/table/
+  * ZX Spectrum 48K ROM disassembly: https://skoolkid.github.io/rom/maps/all.html
+  * ZX Spectrum ASCII character set: http://www.worldofspectrum.org/ZXBasicManual/zxmanappa.html
+  * Z80 tutorial: https://chuntey.wordpress.com/category/z80-assembly/page/3/
+
 # TODO #
   * Screen fill
   * Keyboard inputs/movements
