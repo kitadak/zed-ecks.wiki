@@ -6,6 +6,7 @@
 
 # TODO #
   * Screen fill
+  * Dynamic graphics generation
   * Keyboard inputs/movements
   * Collision detection
   * Audio
