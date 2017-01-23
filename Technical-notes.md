@@ -23,6 +23,20 @@
   * Print position:
       - If not reset, print pointer moves from left->right, top->bottom
 
+# Audio - Semitones #
+  * 046E  DEFB $89,$02,$D0,$12,$86  261.63 Hz - C
+  * 0473  DEFB $89,$0A,$97,$60,$75  277.18 Hz - C#
+  * 0478  DEFB $89,$12,$D5,$17,$1F  293.66 Hz - D
+  * 047D  DEFB $89,$1B,$90,$41,$02  311.13 Hz - D#
+  * 0482  DEFB $89,$24,$D0,$53,$CA  329.63 Hz - E
+  * 0487  DEFB $89,$2E,$9D,$36,$B1  349.23 Hz - F
+  * 048C  DEFB $89,$38,$FF,$49,$3E  369.99 Hz - F#
+  * 0491  DEFB $89,$43,$FF,$6A,$73  392.00 Hz - G
+  * 0496  DEFB $89,$4F,$A7,$00,$54  415.30 Hz - G#
+  * 049B  DEFB $89,$5C,$00,$00,$00  440.00 Hz - A
+  * 04A0  DEFB $89,$69,$14,$F6,$24  466.16 Hz - A#
+  * 04A5  DEFB $89,$76,$F1,$10,$05  493.88 Hz - B
+
 # Frequently used routines #
   * $0daf - clear screen
   * $1a1b - print number in BC to screen at current position
