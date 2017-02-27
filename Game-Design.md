@@ -26,12 +26,24 @@ Each puyo will only be represented by 4 colors: Red, Blue, Green and Yellow.
 A puyo will be composed of a 16x16 sprite. This will take up 2x2 cells on the ZX Spectrum screen.
 A puyo will fall in intervals of 1 cell. A puyo can be moved left or right by an interval of 2 cells.
 
-The board will be represented by an array of 60 bytes.
+The board will be represented by an array of 60 bytes, with each puyo being 1 byte large.
 ```
 |7|6|5|4|3|2|1|0|
 Bits 7-4 represent the shape of the puyo. This is determined by the orthogonal neighbors of the same color.
-Bits 2-1 represent the color of the puyo. 
-Bit 0 represents whether 
+7 - Up
+6 - Right
+5 - Down
+4 - Left
+Bits 3-2 represent the color of the puyo. 
+00 - Red
+01 - Blue
+10 - Green
+11 - Yellow
+Bits 1-0 are used to determine status.
+00 - Empty
+01 - Visited
+10 - Delete
+11 - Unused
 ```
 
 
@@ -64,7 +76,6 @@ Bit 0 represents whether
 | Routine         | Description                                                              |
 |-----------------|--------------------------------------------------------------------------|
 | Clear Puyo      | Detect if 4 or more puyos are connected on the board. If so, clear them. |
-| Two player mode | Players should be able to compete against each other by sending garbage. |
 | Garbage removal | Cleared puyos will also remove any immediately connected puyos.          |
 
 
