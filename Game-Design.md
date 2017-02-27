@@ -5,7 +5,9 @@
 Puyo puyo is a falling block puzzle game similar to tetris.
 
 A pair of colored blobs (known as puyos) fall from the ceiling into
-a 6x10 size pit.
+a 6x9 size pit.
+The top row will be hidden from view.
+
 
 The pair of blobs can be moved left, right, down, or rotated.
 
@@ -26,7 +28,22 @@ Each puyo will only be represented by 4 colors: Red, Blue, Green and Yellow.
 A puyo will be composed of a 16x16 sprite. This will take up 2x2 cells on the ZX Spectrum screen.
 A puyo will fall in intervals of 1 cell. A puyo can be moved left or right by an interval of 2 cells.
 
-The board will be represented by an array of 60 bytes, with each puyo being 1 byte large.
+The board will be represented by an array of 66 bytes, with each puyo being 1 byte large.
+If the board has settled and there are no more clears, if there exists a puyo at 23, it will result in a game over.
+``` 
+ 0 11 22 33 44 55 -- this row is hidden from player view
+ 1 12 23 34 45 56 -- if there is a puyo at 34 when spawning, jump to gameover
+ 2 13 24 35 46 57
+ 3 14 25 36 47 58
+ 4 15 26 37 48 59
+ 5 16 27 38 49 60
+ 6 17 28 39 50 61
+ 7 18 29 40 51 62
+ 8 19 30 41 52 63
+ 9 20 31 42 53 64
+10 21 32 43 54 65
+```
+
 ```
 |7|6|5|4|3|2|1|0|
 Bits 7-4 represent the shape of the puyo. This is determined by the orthogonal neighbors of the same color.
