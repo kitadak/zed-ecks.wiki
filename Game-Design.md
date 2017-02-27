@@ -41,9 +41,9 @@ Bits 3-2 represent the color of the puyo.
 11 - Yellow
 Bits 1-0 are used to determine status.
 00 - Empty
-01 - Visited
-10 - Delete
-11 - Unused
+01 - Exists
+10 - Visited
+11 - Delete
 ```
 
 
