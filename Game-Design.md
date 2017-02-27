@@ -32,7 +32,7 @@ The board will be represented by an array of 66 bytes, with each puyo being 1 by
 If the board has settled and there are no more clears, if there exists a puyo at 23, it will result in a game over.
 ``` 
  0 11 22 33 44 55 -- this row is hidden from player view
- 1 12 23 34 45 56 -- if there is a puyo at 34 when spawning, jump to gameover
+ 1 12 23 34 45 56 -- if there is a puyo at 23 when spawning, jump to gameover
  2 13 24 35 46 57
  3 14 25 36 47 58
  4 15 26 37 48 59
