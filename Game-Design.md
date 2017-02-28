@@ -96,3 +96,16 @@ Bits 1-0 are used to determine status.
 | Garbage removal | Cleared puyos will also remove any immediately connected puyos.          |
 
 
+Variables required:
+```
+| Variable        | Location | Size  | Description                                                   |
+|-----------------|----------|-------| --------------------------------------------------------------|
+| player_score    | 0x       | 2 B   | The player's current score                                    |
+| high_score      | 0x       | 4 B   | The highest score this session                                |
+| next_puyo       | 0x       | 2 B   | The next two puyos to be spawned                              |
+| player_board    | 0x       | 66 B  | The player's board                                            |
+| 
+
+
+
+```
