@@ -97,7 +97,6 @@ Bits 1-0 are used to determine status.
 
 
 ## Variables 
-```
 | Variable        | Location | Size  | Description                                                   |
 |-----------------|----------|-------| --------------------------------------------------------------|
 | player_board    | 0x8000   | 66 B  | The player's board                                            |
