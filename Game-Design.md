@@ -5,7 +5,7 @@
 Puyo puyo is a falling block puzzle game similar to tetris.
 
 A pair of colored blobs (known as puyos) fall from the ceiling into
-a 6x9 size pit.
+a 6x9 (6x10 with hidden row) size pit.
 The top row will be hidden from view.
 
 
@@ -28,20 +28,19 @@ Each puyo will only be represented by 4 colors: Red, Blue, Green and Yellow.
 A puyo will be composed of a 16x16 sprite. This will take up 2x2 cells on the ZX Spectrum screen.
 A puyo will fall in intervals of 1 cell. A puyo can be moved left or right by an interval of 2 cells.
 
-The board will be represented by an array of 66 bytes, with each puyo being 1 byte large.
-If the board has settled and there are no more clears, if there exists a puyo at 23, it will result in a game over.
+The board will be represented by an array of 60 bytes, with each puyo being 1 byte large.
+If the board has settled and there are no more clears, if there exists a puyo at 21, it will result in a game over.
 ``` 
- 0 11 22 33 44 55 -- this row is hidden from player view
- 1 12 23 34 45 56 -- if there is a puyo at 23 when spawning, jump to gameover
- 2 13 24 35 46 57
- 3 14 25 36 47 58
- 4 15 26 37 48 59
- 5 16 27 38 49 60
- 6 17 28 39 50 61
- 7 18 29 40 51 62
- 8 19 30 41 52 63
- 9 20 31 42 53 64
-10 21 32 43 54 65
+0 10 20 30 40 50 -- this row is hidden from player view
+1 11 21 31 41 51 -- if there is a puyo at 21 when spawning, jump to gameover
+2 12 22 32 42 52
+3 13 23 33 43 53
+4 14 24 34 44 54
+5 15 25 35 45 55
+6 16 26 36 46 56
+7 17 27 37 47 57
+8 18 28 38 48 58 
+9 19 29 39 49 59
 ```
 
 ```
@@ -56,11 +55,12 @@ Bits 3-2 represent the color of the puyo.
 01 - Blue
 10 - Green
 11 - Yellow
-Bits 1-0 are used to determine status.
-00 - Empty
-01 - Exists
-10 - Visited
-11 - Delete
+Bit 1 determines visited/deletion.
+0 - unvisited
+1 - visited
+Bit 0 determines existence.
+0 - Empty
+1 - Exists
 ```
 
 
@@ -97,9 +97,9 @@ Bits 1-0 are used to determine status.
 
 
 ## Variables 
-| Variable        | Location | Size  | Description                                                   |
-|-----------------|----------|-------| --------------------------------------------------------------|
-| player_board    | 0x8000   | 66 B  | The player's board                                            |
-| next_puyo       | 0x8050   | 2 B   | The next two puyos to be spawned                              |
-| player_score    | 0x8052   | 4 B   | The player's current score                                    |
-| high_score      | 0x8056   | 4 B   | The highest score this session                                |
+| Variable        | Size  | Description                                                   |
+|-----------------|-------| --------------------------------------------------------------|
+| player_board    | 66 B  | The player's board                                            |
+| next_puyo       | 2 B   | The next two puyos to be spawned                              |
+| player_score    | 4 B   | The player's current score                                    |
+| high_score      | 4 B   | The highest score this session                                |
