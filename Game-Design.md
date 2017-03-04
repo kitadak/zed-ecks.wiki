@@ -56,6 +56,7 @@ If the board has settled and there are no more clears, if there exists a puyo at
 ```
 
 ```
+Cell representation
 |7|6|5|4|3|2|1|0|
 Bits 7-4 represent the shape of the puyo. This is determined by the orthogonal neighbors of the same color.
 7 - Up
@@ -73,6 +74,17 @@ Bit 1 determines visited/deletion.
 Bit 0 determines existence.
 0 - Empty
 1 - Exists
+```
+```
+Current puyo pair representation
+|7|6|5|4|3|2|1|0|
+Bits 7-2 represent position of pivot puyo on board (0-59)
+Bits 1-0 representation orientation
+00 - up
+01 - right
+10 - down
+11 - left
+Starts at position 21 (0x15) in the up orientation, so: 01010100 (0x54)
 ```
 
 
