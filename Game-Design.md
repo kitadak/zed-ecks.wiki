@@ -123,7 +123,8 @@ Starts at position 21 (0x15) in the up orientation, so: 01010100 (0x54)
 ## Variables 
 | Variable        | Size  | Description                                                   |
 |-----------------|-------| --------------------------------------------------------------|
-| player_board    | 66 B  | The player's board                                            |
+| player_board    | 60 B  | The player's board                                            |
 | next_puyo       | 2 B   | The next two puyos to be spawned                              |
 | player_score    | 4 B   | The player's current score                                    |
 | high_score      | 4 B   | The highest score this session                                |
+| curr_puyo       | 2 B   | The current puyo pair                                         |
