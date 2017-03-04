@@ -42,6 +42,18 @@ If the board has settled and there are no more clears, if there exists a puyo at
 8 18 28 38 48 58 
 9 19 29 39 49 59
 ```
+``` 
+00 0A 14 1E 28 32
+01 0B 15 1F 29 33
+02 0C 16 20 2A 34
+03 0D 17 21 2B 35
+04 0E 18 22 2C 36
+05 0F 19 23 2D 37
+06 10 1A 24 2E 38
+07 11 1B 25 2F 39
+08 12 1C 26 30 3A 
+09 13 1D 27 31 3B
+```
 
 ```
 |7|6|5|4|3|2|1|0|
