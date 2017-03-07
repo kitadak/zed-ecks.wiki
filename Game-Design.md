@@ -64,8 +64,8 @@ Bits 7-4 represent the shape of the puyo. This is determined by the orthogonal n
 5 - Down
 4 - Left
 Bits 3-2 represent the color of the puyo. 
-00 - Red
-01 - Blue
+00 - Blue
+01 - Red
 10 - Green
 11 - Yellow
 Bit 1 determines visited/deletion.
