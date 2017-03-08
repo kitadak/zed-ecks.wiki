@@ -77,6 +77,7 @@ Bit 0 determines existence.
 ```
 ```
 Current puyo pair representation
+Applies for both current and previous position
 |7|6|5|4|3|2|1|0|
 Bits 7-2 represent position of pivot puyo on board (0-59)
 Bits 1-0 representation orientation
@@ -85,6 +86,12 @@ Bits 1-0 representation orientation
 10 - down
 11 - left
 Starts at position 21 (0x15) in the up orientation, so: 01010100 (0x54)
+
+Pair color
+|7|6|5|4|3|2|1|0|
+Bits 7-4 are currently unused.
+Bits 3-2 represent color of second puyo
+Bits 1-0 represent color of pivot puyo
 ```
 
 
