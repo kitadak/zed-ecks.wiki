@@ -2,18 +2,18 @@ The board size is going to be 6x11. The top most row will be hidden, making a vi
 Board will be represented by 2x8x12 bytes.
 The first and last rows/columns will be considered walls.
 ```
-000 024 048 072 096 120 144 168 
-002 026 050 074 098 122 146 170 <- hidden row, invisible from player view
-004 028 052 076 100 124 148 172 <- 076 determines if player loses or not
-006 030 054 078 102 126 150 174
-008 032 056 080 104 128 152 176
-010 034 058 082 106 130 154 178
-012 036 060 084 108 132 156 180
-014 038 062 086 110 134 158 182
-016 040 064 088 112 136 160 184
-018 042 066 090 114 138 162 186
-020 044 068 092 116 140 164 188
-022 046 070 094 118 142 166 190
+  0  24  48  72  96 120 144 168 
+  2  26  50  74  98 122 146 170 <- hidden row, invisible from player view
+  4  28  52  76 100 124 148 172 <- 076 determines if player loses or not
+  6  30  54  78 102 126 150 174
+  8  32  56  80 104 128 152 176
+ 10  34  58  82 106 130 154 178
+ 12  36  60  84 108 132 156 180
+ 14  38  62  86 110 134 158 182
+ 16  40  64  88 112 136 160 184
+ 18  42  66  90 114 138 162 186
+ 20  44  68  92 116 140 164 188
+ 22  46  70  94 118 142 166 190
 ```
 
 A puyo will be represented as follows:
@@ -29,8 +29,8 @@ Bits |07|06|05|04| -> orthogonally-connected puyos.
 05 -> down
 04 -> left
 
-Bit |03| -> existence
-0 = empty, 1 = filled
+Bit |03| -> visited bit, used for clearing algorithm
+0 -> unvisited, 1 -> visited
 
 Bits |02|01|00| -> represent color
 GRB
@@ -41,5 +41,9 @@ Puyos come in Blue, Red, Green, and Yellow.
 110 -> Yellow
 
 These bits match where the attribute bytes store INK color.
+
+Special colors: 
+000 -> Empty Space
+111 -> Wall
 ```
 
