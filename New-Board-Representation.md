@@ -60,7 +60,34 @@ Special colors:
 111 -> Wall
 ```
 
-Comments
---------
+## Current active puyo pair information ##
+```
+prev_pair (2 bytes): Previous position of active pair
+curr_pair (2 bytes): Updated position of active pair
+
+|07|06|05|04|03|02|01|00| <- first byte
+|15|14|13|12|11|10|09|08| <- second byte
+
+For both the variables above:
+Bits 07-00 represent pivot puyo position on board (0-95)
+Bits 09-08 represent the pair orientation
+00 - up
+01 - right
+10 - down
+11 - left
+Bits 15-10 are unused and should be 0's unless otherwise stated
+
+pair_color (1 byte): Active puyo pair color
+|7|6|5|4|3|2|1|0|
+Bits 7-4 are unused and should be 0's unless otherwise stated
+Bits 3-2 determines color of pivot puyo
+Bits 1-0 determines color of second puyo
+00 - Blue
+01 - Red
+10 - Green
+11 - Yellow
+```
+
+## Comments ##
 * With the above representation, visible board is 6x9 (9 visible rows + 2 top/bottom walls + 1 hidden = 12)
 * Can afford 6x10 visible rows now that rotation routine needs 2 bytes for orientation anyway
