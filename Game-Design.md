@@ -68,7 +68,7 @@ Check [New Board Representation](https://github.com/addtea/zed-ecks/wiki/New-Boa
 ## Variables 
 | Variable        | Size  | Description                                                   |
 |-----------------|-------| --------------------------------------------------------------|
-| player_board    | 60 B  | The player's board                                            |
+| player_board    | 192 B | The player's board                                            |
 | next_puyo       | 2 B   | The next two puyos to be spawned                              |
 | player_score    | 4 B   | The player's current score                                    |
 | high_score      | 4 B   | The highest score this session                                |
