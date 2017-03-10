@@ -3,7 +3,7 @@ Board will be represented by 2x8x12 bytes.
 The first and last rows/columns will be considered walls.
 ```
   0  24  48  72  96 120 144 168 <- hidden row, invisible from player view
-  2  26  50  74  98 122 146 170 <- 076 determines if player loses or not
+  2  26  50  74  98 122 146 170 <- 74 determines if player loses or not
   4  28  52  76 100 124 148 172 
   6  30  54  78 102 126 150 174
   8  32  56  80 104 128 152 176
