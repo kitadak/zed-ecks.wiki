@@ -84,13 +84,13 @@ Bits 15-10 are unused and should be 0's unless otherwise stated
 
 pair_color (1 byte): Active puyo pair color
 |7|6|5|4|3|2|1|0|
-Bits 7-4 are unused and should be 0's unless otherwise stated
-Bits 3-2 determines color of pivot puyo
-Bits 1-0 determines color of second puyo
-00 - Blue
-01 - Red
-10 - Green
-11 - Yellow
+Bits 7-6 are unused and should be 0's unless otherwise stated
+Bits 5-3 determines color of pivot puyo
+Bits 2-0 determines color of second puyo
+001 -> Blue
+010 -> Red
+100 -> Green
+110 -> Yellow
 ```
 
 ## Comments ##
