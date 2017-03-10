@@ -2,19 +2,6 @@ The board size is going to be 6x11. The top most row will be hidden, making a vi
 Board will be represented by 2x8x12 bytes.
 The first and last rows/columns will be considered walls.
 ```
-  0  12  24  36  58  60  72  84
-  1  13  25  37  59  61  73  85 <- hidden row, invisible from player view
-  2  14  26  38  50  62  74  86 <- 076 determines if player loses or not
-  3  15  27  39  51  63  75  87
-  4  16  28  40  52  64  76  88
-  5  17  29  41  53  65  77  89
-  6  18  30  42  54  66  78  90
-  7  19  31  43  55  67  79  91
-  8  20  32  44  56  68  80  92
-  9  21  33  45  57  69  81  93
- 10  22  34  46  58  70  82  94
- 11  23  35  47  59  71  83  95
-
   0  24  48  72  96 120 144 168 
   2  26  50  74  98 122 146 170 <- hidden row, invisible from player view
   4  28  52  76 100 124 148 172 <- 076 determines if player loses or not
@@ -28,7 +15,22 @@ The first and last rows/columns will be considered walls.
  20  44  68  92 116 140 164 188
  22  46  70  94 118 142 166 190
 ```
+```
+6x10 visible board, with first and last columns and bottom row as walls
 
+  0  12  24  36  58  60  72  84 <- hidden row, invisible from player view
+  1  13  25  37  59  61  73  85 <- 37 determines if player loses or not
+  2  14  26  38  50  62  74  86
+  3  15  27  39  51  63  75  87
+  4  16  28  40  52  64  76  88
+  5  17  29  41  53  65  77  89
+  6  18  30  42  54  66  78  90
+  7  19  31  43  55  67  79  91
+  8  20  32  44  56  68  80  92
+  9  21  33  45  57  69  81  93
+ 10  22  34  46  58  70  82  94
+ 11  23  35  47  59  71  83  95
+```
 A puyo will be represented as follows:
 
 ```
