@@ -10,11 +10,12 @@ D - Right
 H - Rotate Left
 J - Rotate Right
 P - Start/Pause
-```
 
-The following pairs of buttons cannot be active at the same time.
+
+The following pairs of buttons cannot be active at the same time:
 Left/Right
 Up/Down
 Rotate Left/Rotate Right
 
 In the event that this occurs, neither will reported as pressed.
+```
