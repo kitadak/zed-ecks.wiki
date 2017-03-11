@@ -1,4 +1,8 @@
 Controls: 
+```
+|7|6|5|4|3|2|1|0|
+ W S A D   P H J
+
 W - Up
 A - Left
 S - Down
@@ -6,10 +10,6 @@ D - Right
 H - Rotate Left
 J - Rotate Right
 P - Start/Pause
-
-```
-|7|6|5|4|3|2|1|0|
- W S A D   P H J
 ```
 
 The following pairs of buttons cannot be active at the same time.
