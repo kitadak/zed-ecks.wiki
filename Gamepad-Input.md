@@ -7,8 +7,8 @@ W - Up
 A - Left
 S - Down
 D - Right
-H - Rotate Left
-J - Rotate Right
+H - Rotate CCW
+J - Rotate CW
 P - Start/Pause
 
 
