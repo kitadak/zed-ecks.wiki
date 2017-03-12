@@ -1,7 +1,7 @@
 Controls: 
 ```
 |7|6|5|4|3|2|1|0|
- A S D W   P H J
+ P W   H J A S D
 
 W - Up
 A - Left
