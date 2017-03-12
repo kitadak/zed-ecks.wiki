@@ -1,6 +1,6 @@
 The board size is going to be 6x11. The top most row will be hidden, making a visible board size of 6x10.
 Board will be represented by 2x8x12 bytes.
-The first and last rows/columns will be considered walls.
+The first and last columns and the last row will be considered walls.
 Index representation: (Get index and shift left to get the puyo at that board location)
 ```
 6x10 visible board, with first and last columns and bottom row as walls
@@ -96,5 +96,4 @@ Bits 2-0 determines color of second puyo
 ```
 
 ## Comments ##
-* With the above representation, visible board is 6x9 (9 visible rows + 2 top/bottom walls + 1 hidden = 12)
 * Can afford 6x10 visible rows now that rotation routine needs 2 bytes for orientation anyway
