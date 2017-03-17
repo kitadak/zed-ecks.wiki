@@ -67,6 +67,7 @@ These bits match where the attribute bytes store INK color.
 Special colors: 
 000 -> Empty Space
 111 -> Wall
+101 -> To Be Deleted
 
 Note: Empty space is assumed to be 0x00 (i.e. visited bit is also 0)
 ```
