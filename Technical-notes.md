@@ -3,7 +3,7 @@
   * ZX Spectrum 48K ROM disassembly: https://skoolkid.github.io/rom/maps/all.html
   * Z80 tutorial: https://chuntey.wordpress.com/category/z80-assembly/page/3/
   * ZX Spectrum Screen memory map: http://www.animatez.co.uk/computers/zx-spectrum/screen-memory-layout/
-  * Binary Coded Decimal: https://en.wikipedia.org/wiki/Double_dabble
+  * Binary Coded Decimal: https://www.msx.org/forum/development/msx-development/32-bit-long-ascii
 
 # TODO #
   1. Main Loop
