@@ -4,7 +4,7 @@
   * Z80 tutorial: https://chuntey.wordpress.com/category/z80-assembly/page/3/
   * ZX Spectrum Screen memory map: http://www.animatez.co.uk/computers/zx-spectrum/screen-memory-layout/
   * Binary Coded Decimal: https://www.msx.org/forum/development/msx-development/32-bit-long-ascii
-
+  * 16-bit multiply routine: http://sgate.emt.bme.hu/patai/publications/z80guide/part4.html
 # TODO #
   1. Main Loop
   2. Write active puyo to board
