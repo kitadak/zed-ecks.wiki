@@ -1,16 +1,23 @@
 # References #
   * Z80 instruction manual: http://clrhome.org/table/
   * ZX Spectrum 48K ROM disassembly: https://skoolkid.github.io/rom/maps/all.html
-  * ZX Spectrum ASCII character set: http://www.worldofspectrum.org/ZXBasicManual/zxmanappa.html
   * Z80 tutorial: https://chuntey.wordpress.com/category/z80-assembly/page/3/
   * ZX Spectrum Screen memory map: http://www.animatez.co.uk/computers/zx-spectrum/screen-memory-layout/
+  * Binary Coded Decimal: http://jgmalcolm.com/z80/variables/bcd.htm
 
 # TODO #
-  * Screen fill
-  * Dynamic graphics generation
-  * Keyboard inputs/movements
-  * Collision detection
-  * Audio
+  1. Main Loop
+  2. Write active puyo to board
+  3. Puyo Drop
+  4. Greets
+  5. Game Over
+  6. Score calc/Display
+  7. Level 
+  8. Avatar
+  9. Pause
+  10. Sound Effects
+  11. Halfway puyo drop
+  12. Flickering
 
 # Color attributes #
   * (128xFLASH)+(64xBRIGHT)+(8xPAPER)+INK
